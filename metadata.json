@@ -1,0 +1,5 @@
+{
+  "name": "VizAI - Expert Data Visualization Assistant",
+  "description": "An intelligent data visualization tool where an AI consultant helps you draft, analyze, and render impactful charts from your data using the Gemini API.",
+  "requestFramePermissions": []
+}
